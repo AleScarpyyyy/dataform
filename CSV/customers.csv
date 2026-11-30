@@ -1,0 +1,4 @@
+customer_id,first_name,last_name,email,phone,city,registration_date,password_hash
+1,alessandro,scarpetta,a.scarpetta05@gmail.com,3472557988,vedano al lambro,2026-11-27 10:42:34,$2a$12$UW62lZ8fFooQ9xTZ1nKmYu5CkcqGLxwKwZjhbzRFgLXtCITQCLd6S
+2,luca,rossi,luca.rossi@gmauil.com,093934825,milano,2026-11-27 16:20:55,$2a$12$Thi6xK1QhgTyRXbbMb.fwuwOSjeCE2Yu83YGY2nk4FUW6wlKKT9z6
+3,mario,neri,mario.neri0193@gmail.com,345678901,monza,2026-11-27 16:49:34,$2a$12$mxJHdFj.SSlrhQIKj04CHuAVhSf9UEewAl5nwkv4xSYITjt9Yn8xq

@@ -1,0 +1,25 @@
+product_id,product_name,category,price,stock_quantity,description,image_url,featured
+1,Cuffie Studio Pro,Audio,129.90,31,Cuffie wireless over-ear con cancellazione attiva del rumore e audio ad alta definizione.,https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85,true
+2,Speaker Mini Bluetooth,Audio,49.90,50,Speaker portatile compatto impermeabile e con autonomia fino a 12 ore.,https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=900&q=85,true
+3,Auricolari Air Buds,Audio,79.00,41,Auricolari true wireless con custodia di ricarica rapida e microfoni integrati.,https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=900&q=85,false
+4,Smartwatch Active,Wearable,159.00,21,Smartwatch con GPS e monitoraggio del sonno e display AMOLED.,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85,true
+5,Fitness Band 5,Wearable,59.90,63,Bracciale fitness leggero con cardiofrequenzimetro e modalità sport.,https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?auto=format&fit=crop&w=900&q=85,false
+6,Zaino Urban 20L,Accessori,69.90,28,Zaino urbano resistente all?acqua con scomparto imbottito per laptop.,https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85,true
+7,Borraccia Termica,Accessori,24.90,80,Borraccia in acciaio da 750 ml per bevande calde e fredde.,https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=85,false
+8,Lampada Desk LED,Casa,39.90,23,Lampada dimmerabile con temperatura colore regolabile.,https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85,false
+9,Tastiera Meccanica,Informatica,99.90,19,Tastiera compatta con switch tattili e retroilluminazione RGB.,https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=85,true
+10,Mouse Wireless Ergo,Informatica,44.90,42,Mouse ergonomico senza fili con sensore preciso e batteria ricaricabile.,https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=900&q=85,false
+11,Webcam Full HD,Informatica,74.90,22,Webcam 1080p con autofocus e microfono stereo e copri-obiettivo privacy.,https://images.unsplash.com/photo-1587826080692-f439cd0b70da?auto=format&fit=crop&w=900&q=85,false
+12,Power Bank 20K,Accessori,39.90,57,Batteria esterna da 20.000 mAh con ricarica rapida USB-C.,https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=900&q=85,false
+13,Supporto Laptop Air,Informatica,34.90,31,Supporto in alluminio regolabile per migliorare postura e ventilazione.,https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=900&q=85,false
+14,Tazza Smart Heat,Casa,89.00,8,Tazza termica con base di ricarica e temperatura controllata.,https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=900&q=85,false
+15,Occhiali Blue Light,Accessori,29.90,32,Montatura leggera con lenti anti luce blu.,https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=85,false
+16,Mini Proiettore HD,Casa,219.00,9,Proiettore compatto HD con Wi-Fi e correzione keystone.,https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=85,true
+17,Hub USB-C 7-in-1,Informatica,54.90,40,Hub multiporta con HDMI 4K e lettori SD e porte USB.,https://images.unsplash.com/photo-1625842268584-8f3296236761?auto=format&fit=crop&w=900&q=85,false
+18,Tappetino Desk Mat,Accessori,19.90,73,Ampio tappetino da scrivania antiscivolo.,https://images.unsplash.com/photo-1616627451515-cbc80e4ece0b?auto=format&fit=crop&w=900&q=85,false
+19,Microfono Podcast USB,Audio,119.00,17,Microfono USB cardioide per podcast e streaming e videochiamate.,https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=900&q=85,false
+20,Caricatore GaN 65W,Accessori,45.00,61,Caricatore compatto a tre porte per laptop e tablet e smartphone.,https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=900&q=85,false
+21,Smart Plug Wi-Fi,Casa,18.90,48,Presa smart con controllo da app e programmazione.,https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=900&q=85,false
+22,Fotocamera Instant,Elettronica,99.90,10,Fotocamera istantanea compatta per stampare i ricordi.,https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=85,false
+23,Custodia Tablet Folio,Accessori,32.90,23,Custodia protettiva con supporto per tablet da 10 pollici.,https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=900&q=85,false
+24,Router Mesh Wi-Fi 6,Informatica,189.00,1,Sistema mesh dual-band per copertura stabile in casa.,https://images.unsplash.com/photo-1606904825846-647eb07f5be2?auto=format&fit=crop&w=900&q=85,false
